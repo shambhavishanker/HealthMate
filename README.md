@@ -1,5 +1,5 @@
 # HealthMate — Personal Wellness Assistant
-A beginner friendly Python console app to check basic physical and mental wellness indicators and provide safe first aid steps.
+A Python based console app to check basic physical and mental wellness indicators and provide safe first aid steps.
 
 ## Features
 - Profile setup
